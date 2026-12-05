@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T12:00:05",
+  "updated_at": "2026-12-05T12:00:06",
   "source": "Google Scholar",
   "profile": "https://scholar.google.com/citations?user=89e5aoQAAAAJ",
   "name": "Francisco Hernando-Gallego",
@@ -14,7 +14,7 @@
     "2023": 18,
     "2024": 17,
     "2025": 64,
-    "2026": 148
+    "2026": 151
   },
   "publications": [
     {
@@ -22,7 +22,7 @@
       "authors": "Masoud Kaveh and Farshad Rostami Ghadi and F. Hernando-Galego and Diego Martín and Kai-Kit Wong and Riku Jäntti",
       "year": "2026",
       "venue": "IEEE Wireless Communications Letters, 2026",
-      "citations": 22,
+      "citations": 23,
       "author_pub_id": "89e5aoQAAAAJ:3fE2CSJIrl8C",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3A3fE2CSJIrl8C",
       "slug": "2026-physical-layer-security-over-fluid-reconfigurable-intelligent-surface-as-2569dd19",
@@ -395,6 +395,24 @@
       "openalex_id": "https://openalex.org/W4409165616"
     },
     {
+      "title": "A hybrid bio-inspired approach for clustering and routing in UWSNs using MPA and HGS",
+      "authors": "Haitao Li and Mohammad Khishe and F. Hernando-Galego and Diego Martín",
+      "year": "2025",
+      "venue": "Sustainable Computing: Informatics and Systems 46, 101108, 2025",
+      "citations": 8,
+      "author_pub_id": "89e5aoQAAAAJ:zYLM7Y9cAGgC",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3AzYLM7Y9cAGgC",
+      "slug": "2025-a-hybrid-bio-inspired-approach-for-clustering-and-routing-in-uwsns-using-759f5342",
+      "doi": "10.1016/j.suscom.2025.101108",
+      "journal": "Sustainable Computing: Informatics and Systems",
+      "publisher": "Elsevier BV",
+      "published": "2025-06",
+      "volume": "46",
+      "pages": "101108",
+      "type": "journal-article",
+      "openalex_id": "https://openalex.org/W4408104367"
+    },
+    {
       "title": "Notion meta-learner: A technique for few-shot learning in music genre recognition",
       "authors": "Jinhong Shi and F. Hernando-Galego and Diego Martín and Mohammad Khishe",
       "year": "2025",
@@ -431,24 +449,6 @@
       "type": "journal-article",
       "openalex_id": "https://openalex.org/W4415564691",
       "open_access_url": "https://www.mdpi.com/2073-8994/17/11/1800/pdf?version=1761377615"
-    },
-    {
-      "title": "A hybrid bio-inspired approach for clustering and routing in UWSNs using MPA and HGS",
-      "authors": "Haitao Li and Mohammad Khishe and F. Hernando-Galego and Diego Martín",
-      "year": "2025",
-      "venue": "Sustainable Computing: Informatics and Systems 46, 101108, 2025",
-      "citations": 7,
-      "author_pub_id": "89e5aoQAAAAJ:zYLM7Y9cAGgC",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3AzYLM7Y9cAGgC",
-      "slug": "2025-a-hybrid-bio-inspired-approach-for-clustering-and-routing-in-uwsns-using-759f5342",
-      "doi": "10.1016/j.suscom.2025.101108",
-      "journal": "Sustainable Computing: Informatics and Systems",
-      "publisher": "Elsevier BV",
-      "published": "2025-06",
-      "volume": "46",
-      "pages": "101108",
-      "type": "journal-article",
-      "openalex_id": "https://openalex.org/W4408104367"
     },
     {
       "title": "Secure Cooperative Dual-RIS-Aided V2V Communication: An Evolutionary Transformer–GRU Framework for Secrecy Rate Maximization in Vehicular Networks",
@@ -495,7 +495,7 @@
       "authors": "Anita Ershadi Oskouei and Maral Keramat Dashliboroun and Pardis Sadatian Moghaddam and Nuria Serrano and F. Hernando-Galego and Diego Martín and José Vicente Álvarez-Bravo",
       "year": "2025",
       "venue": "Energies 19 (1), 198, 2025",
-      "citations": 2,
+      "citations": 3,
       "author_pub_id": "89e5aoQAAAAJ:qxL8FJ1GzNcC",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3AqxL8FJ1GzNcC",
       "slug": "2025-an-optimized-drl-gan-approach-for-robust-anomaly-detection-in-multi-scal-b97302f2",
@@ -722,11 +722,11 @@
       "slug": "undated-orthogonal-multi-sequences-for-efficiently-jamming-the-umts-signal-ad1ef654"
     }
   ],
-  "total_citations": 328,
+  "total_citations": 331,
   "citations_5y": 281,
   "hindex": 8,
   "hindex5y": 8,
   "i10index": 7,
   "i10index5y": 7,
-  "citations_current_year": 148
+  "citations_current_year": 151
 }
