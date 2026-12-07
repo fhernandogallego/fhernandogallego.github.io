@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T12:00:06",
+  "updated_at": "2026-12-07T12:00:06",
   "source": "Google Scholar",
   "profile": "https://scholar.google.com/citations?user=89e5aoQAAAAJ",
   "name": "Francisco Hernando-Gallego",
@@ -14,7 +14,7 @@
     "2023": 18,
     "2024": 17,
     "2025": 64,
-    "2026": 151
+    "2026": 152
   },
   "publications": [
     {
@@ -245,6 +245,16 @@
       "open_access_url": "https://doi.org/10.1016/j.asej.2026.104115"
     },
     {
+      "title": "From Postgraduate to Undergraduate: Quantum Computing in University Education in Computer Engineering within the Spanish Public System",
+      "authors": "",
+      "year": "2026",
+      "venue": "",
+      "citations": 0,
+      "author_pub_id": "89e5aoQAAAAJ:R3hNpaxXUhUC",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3AR3hNpaxXUhUC",
+      "slug": "2026-from-postgraduate-to-undergraduate-quantum-computing-in-university-educa-c421fabd"
+    },
+    {
       "title": "Continuous Fluid Antenna Sampling for Channel Estimation in Cell-Free Massive MIMO",
       "authors": "Masoud Kaveh and Farshad Rostami Ghadi and F. Hernando-Galego and Diego Martin and Riku Jantti and Kai-Kit Wong",
       "year": "2026",
@@ -342,7 +352,7 @@
       "authors": "Mohammad Mehdi Sharifi Nevisi and Mehrdad Shoeibi and F. Hernando-Galego and Diego Martín and Sarvenaz Sadat Khatami",
       "year": "2025",
       "venue": "Energies 18 (10), 2435, 2025",
-      "citations": 26,
+      "citations": 27,
       "author_pub_id": "89e5aoQAAAAJ:WF5omc3nYNoC",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3AWF5omc3nYNoC",
       "slug": "2025-an-evolutionary-deep-reinforcement-learning-based-framework-for-efficien-a8fe084c",
@@ -722,11 +732,11 @@
       "slug": "undated-orthogonal-multi-sequences-for-efficiently-jamming-the-umts-signal-ad1ef654"
     }
   ],
-  "total_citations": 331,
+  "total_citations": 332,
   "citations_5y": 281,
   "hindex": 8,
   "hindex5y": 8,
   "i10index": 7,
   "i10index5y": 7,
-  "citations_current_year": 151
+  "citations_current_year": 152
 }

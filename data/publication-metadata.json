@@ -874,5 +874,32 @@
     "openalex_checked": true,
     "openalex_id": "https://openalex.org/W7223178878",
     "open_access_url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15010895/v2"
+  },
+  "2026-from-postgraduate-to-undergraduate-quantum-computing-in-university-educa-c421fabd": {
+    "status": "matched",
+    "source": "Crossref",
+    "match_score": 1.0,
+    "doi": "10.1109/rita.2026.3759799",
+    "authors": [
+      "José Vicente Álvarez Bravo",
+      "Diego Martín",
+      "F. Hernando-Galego"
+    ],
+    "journal": "IEEE Revista Iberoamericana de Tecnologias del Aprendizaje",
+    "issns": [
+      "1932-8540",
+      "2374-0132"
+    ],
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "published": "2026",
+    "volume": "",
+    "issue": "",
+    "pages": "1-1",
+    "type": "journal-article",
+    "url": "https://doi.org/10.1109/rita.2026.3759799",
+    "abstract_available": true,
+    "updated_at": "2026-12-07T11:17:18+00:00",
+    "openalex_checked": true,
+    "openalex_id": "https://openalex.org/W7242197775"
   }
 }
