@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T12:00:06",
+  "updated_at": "2026-12-08T12:00:06",
   "source": "Google Scholar",
   "profile": "https://scholar.google.com/citations?user=89e5aoQAAAAJ",
   "name": "Francisco Hernando-Gallego",
@@ -246,13 +246,24 @@
     },
     {
       "title": "From Postgraduate to Undergraduate: Quantum Computing in University Education in Computer Engineering within the Spanish Public System",
-      "authors": "",
+      "authors": "José Vicente Álvarez Bravo and Diego Martín and F. Hernando-Galego",
       "year": "2026",
       "venue": "",
       "citations": 0,
       "author_pub_id": "89e5aoQAAAAJ:R3hNpaxXUhUC",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3AR3hNpaxXUhUC",
-      "slug": "2026-from-postgraduate-to-undergraduate-quantum-computing-in-university-educa-c421fabd"
+      "slug": "2026-from-postgraduate-to-undergraduate-quantum-computing-in-university-educa-c421fabd",
+      "doi": "10.1109/rita.2026.3759799",
+      "journal": "IEEE Revista Iberoamericana de Tecnologias del Aprendizaje",
+      "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+      "published": "2026",
+      "pages": "1-1",
+      "type": "journal-article",
+      "issns": [
+        "1932-8540",
+        "2374-0132"
+      ],
+      "openalex_id": "https://openalex.org/W7242197775"
     },
     {
       "title": "Continuous Fluid Antenna Sampling for Channel Estimation in Cell-Free Massive MIMO",
