@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T12:00:06",
+  "updated_at": "2026-12-12T12:00:05",
   "source": "Google Scholar",
   "profile": "https://scholar.google.com/citations?user=89e5aoQAAAAJ",
   "name": "Francisco Hernando-Gallego",
@@ -14,7 +14,7 @@
     "2023": 18,
     "2024": 17,
     "2025": 64,
-    "2026": 152
+    "2026": 155
   },
   "publications": [
     {
@@ -343,7 +343,7 @@
       "authors": "Pardis Sadatian Moghaddam and Ali Vaziri and Sarvenaz Sadat Khatami and F. Hernando-Galego and Diego Martín",
       "year": "2025",
       "venue": "Future Internet 17 (6), 258, 2025",
-      "citations": 42,
+      "citations": 43,
       "author_pub_id": "89e5aoQAAAAJ:_FxGoFyzp5QC",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3A_FxGoFyzp5QC",
       "slug": "2025-generative-adversarial-and-transformer-network-synergy-for-robust-intrus-f800f451",
@@ -363,7 +363,7 @@
       "authors": "Mohammad Mehdi Sharifi Nevisi and Mehrdad Shoeibi and F. Hernando-Galego and Diego Martín and Sarvenaz Sadat Khatami",
       "year": "2025",
       "venue": "Energies 18 (10), 2435, 2025",
-      "citations": 27,
+      "citations": 28,
       "author_pub_id": "89e5aoQAAAAJ:WF5omc3nYNoC",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3AWF5omc3nYNoC",
       "slug": "2025-an-evolutionary-deep-reinforcement-learning-based-framework-for-efficien-a8fe084c",
@@ -377,6 +377,24 @@
       "type": "journal-article",
       "openalex_id": "https://openalex.org/W4410235697",
       "open_access_url": "https://www.mdpi.com/1996-1073/18/10/2435/pdf?version=1746794439"
+    },
+    {
+      "title": "Enhancing unmanned marine vehicle path planning: A fractal-enhanced chaotic grey wolf and differential evolution approach",
+      "authors": "Chaoyang Zhu and Yassine Bouteraa and Mohammad Khishe and Diego Martín and F. Hernando-Galego and Thavavel Vaiyapuri",
+      "year": "2025",
+      "venue": "Knowledge-Based Systems 317, 113481, 2025",
+      "citations": 22,
+      "author_pub_id": "89e5aoQAAAAJ:YsMSGLbcyi4C",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3AYsMSGLbcyi4C",
+      "slug": "2025-enhancing-unmanned-marine-vehicle-path-planning-a-fractal-enhanced-chaot-8f409bb5",
+      "doi": "10.1016/j.knosys.2025.113481",
+      "journal": "Knowledge-Based Systems",
+      "publisher": "Elsevier BV",
+      "published": "2025-05",
+      "volume": "317",
+      "pages": "113481",
+      "type": "journal-article",
+      "openalex_id": "https://openalex.org/W4409165616"
     },
     {
       "title": "UAV-relay assisted RSMA fluid antenna system: Outage probability analysis",
@@ -396,24 +414,6 @@
       "pages": "2907-2911",
       "type": "journal-article",
       "openalex_id": "https://openalex.org/W4411599949"
-    },
-    {
-      "title": "Enhancing unmanned marine vehicle path planning: A fractal-enhanced chaotic grey wolf and differential evolution approach",
-      "authors": "Chaoyang Zhu and Yassine Bouteraa and Mohammad Khishe and Diego Martín and F. Hernando-Galego and Thavavel Vaiyapuri",
-      "year": "2025",
-      "venue": "Knowledge-Based Systems 317, 113481, 2025",
-      "citations": 21,
-      "author_pub_id": "89e5aoQAAAAJ:YsMSGLbcyi4C",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3AYsMSGLbcyi4C",
-      "slug": "2025-enhancing-unmanned-marine-vehicle-path-planning-a-fractal-enhanced-chaot-8f409bb5",
-      "doi": "10.1016/j.knosys.2025.113481",
-      "journal": "Knowledge-Based Systems",
-      "publisher": "Elsevier BV",
-      "published": "2025-05",
-      "volume": "317",
-      "pages": "113481",
-      "type": "journal-article",
-      "openalex_id": "https://openalex.org/W4409165616"
     },
     {
       "title": "A hybrid bio-inspired approach for clustering and routing in UWSNs using MPA and HGS",
@@ -743,11 +743,11 @@
       "slug": "undated-orthogonal-multi-sequences-for-efficiently-jamming-the-umts-signal-ad1ef654"
     }
   ],
-  "total_citations": 332,
+  "total_citations": 335,
   "citations_5y": 281,
   "hindex": 8,
   "hindex5y": 8,
   "i10index": 7,
   "i10index5y": 7,
-  "citations_current_year": 152
+  "citations_current_year": 155
 }
