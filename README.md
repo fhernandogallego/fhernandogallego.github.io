@@ -94,4 +94,4 @@ The importer preserves verified authors, venues and URLs from the previous websi
 - `data/publication-summaries.json` stores original, curated summaries and verified DOI values separately from third-party publisher abstracts.
 - The homepage stays compact while publication pages provide richer machine-readable context.
 - The University of Valladolid portal, ORCID and Google Scholar remain the authoritative external profiles.
-- Bilingual pages list supervised bachelor's theses and current research, knowledge-transfer and teaching-innovation projects from the CVN dated 14 August 2026.
+- Bilingual pages list supervised bachelor's theses and current research, knowledge-transfer and teaching-innovation projects from the CVN dated 15 December 2026.

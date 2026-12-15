@@ -25,7 +25,7 @@ Google Scholar i10-index (5 years): 7
 Google Scholar citations (current year): 159
 Scholar metrics updated: 2026-12-15
 CNEAI research periods: 1, awarded in 2026 for 2016–2025
-Peer-reviewed journal articles recorded in CVN: 23 (14 August 2026)
+Peer-reviewed journal articles recorded in CVN: 25 (15 December 2026)
 Teaching experience: more than nine years
 Founder: Fransdata Tech Ventures
 
@@ -37,11 +37,11 @@ Founder: Fransdata Tech Ventures
 - Generative AI in computer science education
 
 ## Academic activity
-- Supervised bachelor's theses (16, grouped by year): https://www.fransdata.com/supervision/
-- Research, knowledge-transfer and teaching projects (9): https://www.fransdata.com/projects/
-- Project types: 1 competitive European R&D project, 4 R&D contracts or public-sector agreements, and 4 teaching innovation projects (PID).
+- Supervised bachelor's theses (17, grouped by year): https://www.fransdata.com/supervision/
+- Research, knowledge-transfer and teaching projects (10): https://www.fransdata.com/projects/
+- Project types: 1 European research subcontract, 4 other R&D contracts or public-sector agreements, and 5 teaching innovation projects (PID).
 - Spanish versions: https://www.fransdata.com/es/supervision/ and https://www.fransdata.com/es/projects/
-- Source for supervision and projects: official CVN generated 14 August 2026
+- Source for supervision and projects: official CVN generated 15 December 2026
 
 ## Journal indicator sources
 - Rankings: Scopus CiteScore 2025 (not Clarivate JCR), including all category ranks, quartiles, percentiles and Top 10% flags supplied in the source workbook.
