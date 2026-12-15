@@ -74,3 +74,27 @@ fetch(scholarDataUrl, { cache: 'no-store' })
     sortPublications(publicationSort?.querySelector('input:checked')?.value || 'citations');
   })
   .catch(error => console.info(error.message));
+
+// Keep all entries accessible when JavaScript is unavailable.
+const archive = document.querySelector('.archive');
+if (archive) {
+  const groups = [...archive.querySelectorAll('.year-group, .project-group')];
+  const byYear = !!archive.querySelector('.year-group');
+  const filters = document.createElement('div');
+  filters.className = 'archive-filters';
+  filters.setAttribute('role', 'group');
+  filters.setAttribute('aria-label', archive.getAttribute('aria-label'));
+  const all = spanish ? (byYear ? 'Todos los años' : 'Todos') : (byYear ? 'All years' : 'All');
+  for (const group of [null, ...groups]) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = group ? group.querySelector('h2').textContent : all;
+    button.setAttribute('aria-pressed', String(!group));
+    button.addEventListener('click', () => {
+      for (const item of groups) item.hidden = !!group && item !== group;
+      for (const choice of filters.children) choice.setAttribute('aria-pressed', String(choice === button));
+    });
+    filters.append(button);
+  }
+  archive.before(filters);
+}
