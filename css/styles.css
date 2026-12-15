@@ -174,16 +174,7 @@ body:has(.intro) { border-top: 5px solid var(--link); }
 .portrait {
   position: absolute; right: 0; top: 54%; transform: translateY(-50%);
   width: 26%; aspect-ratio: 1;
-  mask-image: radial-gradient(ellipse 50% 54% at 50% 44%, black 47%, #000b 68%, transparent 100%);
-}
-.portrait::before, .portrait::after {
-  content: ""; position: absolute; inset: 0;
-  background: url("../assets/img/francisco-hernando.jpg") center / cover;
-  filter: grayscale(85%) contrast(1.16) blur(4px);
-}
-.portrait::after {
-  filter: grayscale(85%) contrast(1.18) blur(.45px);
-  mask-image: radial-gradient(ellipse 35% 45% at 50% 47%, black 28%, transparent 100%);
+  background: url("../assets/img/francisco-hernando.jpg?v=ink") center / contain no-repeat;
 }
 .intro h1 { font-size: clamp(2.1rem, 5vw, 3.2rem); letter-spacing: -.04em; text-wrap: balance; }
 .intro .role { color: var(--link); font: 500 1rem/1.5 system-ui, sans-serif; }
