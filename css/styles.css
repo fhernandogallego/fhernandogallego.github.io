@@ -66,8 +66,6 @@ section { padding: 48px 0 64px; }
 .section-title { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; margin-bottom: 10px; }
 h2 { margin: 0; font-size: 1.55rem; font-weight: 400; }
 .section-title > a { flex: none; font: .8rem Arial, sans-serif; }
-.publication-tools { display: flex; justify-content: flex-end; align-items: center; gap: 8px; margin: 0 0 12px; color: var(--muted); font: .76rem Arial, sans-serif; }
-.publication-tools select { padding: 5px 24px 5px 8px; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 2px; font: inherit; }
 .publication-table-wrap { width: 100%; overflow-x: auto; }
 .publication-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
 .publication-table th { padding: 9px 10px; color: var(--muted); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font: 600 .7rem Arial, sans-serif; text-align: left; text-transform: uppercase; letter-spacing: .04em; }
@@ -211,7 +209,6 @@ a:focus-visible, select:focus-visible { outline: 2px solid var(--link); outline-
   .citation-chart { padding: 16px 10px; }
   .citation-bars { grid-template-columns: repeat(8, minmax(0, 1fr)); }
   .section-title { flex-direction: row; align-items: baseline; flex-wrap: wrap; }
-  .publication-tools { justify-content: flex-start; margin-block: 16px; }
   .publication-table thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
   .publication { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 12px; padding-block: 20px; border-top: 1px solid var(--line); }
   .publication-table .publication td { padding: 0; width: auto; border: 0; text-align: left; }
@@ -219,4 +216,38 @@ a:focus-visible, select:focus-visible { outline: 2px solid var(--link); outline-
   .pub-title { font-size: 1.1rem; }
   .pub-citations::before { content: "Citations · "; color: var(--muted); font: .8rem Arial, sans-serif; }
   :lang(es).pub-citations::before { content: "Citas · "; }
+}
+
+.publication-heading {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px;
+  margin-bottom: 20px; font: 500 .84rem system-ui, sans-serif;
+}
+.publication-heading h2 { font-family: Georgia, serif; }
+.publication-heading a { color: var(--link); text-decoration: none; }
+.publication-heading a:hover { text-decoration: underline; }
+#publication-sort {
+  display: flex; margin-left: auto; padding: 4px; background: #eaf2f1;
+  border-radius: 12px; color: #35565c; font-weight: 600;
+}
+#publication-sort label { position: relative; cursor: pointer; }
+#publication-sort input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+#publication-sort span { display: block; padding: 10px 16px; border-radius: 9px; }
+#publication-sort :checked + span { background: #006c69; color: white; }
+#publication-sort :focus-visible + span { outline: 2px solid var(--ink); outline-offset: 2px; }
+.publication-table th {
+  background: #f0f6f6; color: #385660; border: 0; padding-block: 13px;
+  font: 600 .8rem system-ui, sans-serif; text-transform: none; letter-spacing: 0;
+}
+.publication-table th:first-child { padding-left: 14px; border-radius: 8px 0 0 8px; }
+.publication-table th:last-child { padding-right: 14px; border-radius: 0 8px 8px 0; }
+@media (min-width: 741px) {
+  .publication-table td:first-child { padding-left: 14px; }
+  .publication-table td:last-child, .publication-table th:last-child { padding-right: 14px; width: 104px; }
+  .publication-table td:nth-child(2), .publication-table th:nth-child(2) { width: 96px; }
+}
+@media (max-width: 740px) {
+  .publication-heading { justify-content: space-between; gap: 10px; }
+  #publication-sort { width: 100%; text-align: center; }
+  #publication-sort label { flex: 1; }
+  #publication-sort span { padding-inline: 4px; }
 }

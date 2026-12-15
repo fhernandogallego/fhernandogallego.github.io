@@ -71,6 +71,6 @@ fetch(scholarDataUrl, { cache: 'no-store' })
       }
       citations.textContent = new Intl.NumberFormat(document.documentElement.lang).format(paper.citations);
     });
-    sortPublications(publicationSort?.value || 'citations');
+    sortPublications(publicationSort?.querySelector('input:checked')?.value || 'citations');
   })
   .catch(error => console.info(error.message));

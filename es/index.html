@@ -12,7 +12,7 @@
   <link rel="alternate" hreflang="es" href="https://www.fransdata.com/es/">
   <link rel="alternate" hreflang="x-default" href="https://www.fransdata.com/">
   <link rel="icon" type="image/png" sizes="96x96" href="../assets/favicon-short-hair.png">
-  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/styles.css?v=20261215b">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Francisco Hernando-Gallego">
   <meta property="og:description" content="Profesor Ayudante Doctor en la Universidad de Valladolid. Investigación y publicaciones.">
@@ -73,11 +73,17 @@
       </figure>
     </section>
     <section aria-labelledby="publications-title">
-      <div class="section-title"><h2 id="publications-title">Publicaciones</h2><a href="https://scholar.google.com/citations?user=89e5aoQAAAAJ&amp;hl=es">Ver en Scholar</a></div>
-      <div class="publication-tools"><label for="publication-sort">Ordenar por</label><select id="publication-sort"><option value="citations">Citas</option><option value="year">Año</option></select></div>
+      <div class="publication-heading">
+        <h2 id="publications-title">Publicaciones</h2>
+        <a href="https://scholar.google.com/citations?user=89e5aoQAAAAJ&amp;hl=es">Google Scholar <span aria-hidden="true">↗</span></a>
+        <div id="publication-sort" role="group" aria-label="Ordenar por">
+          <label><input type="radio" name="order" value="citations" checked><span>Más citadas</span></label>
+          <label><input type="radio" name="order" value="year"><span>Más recientes</span></label>
+        </div>
+      </div>
       <div class="publication-table-wrap">
       <table class="publication-table">
-        <thead><tr><th scope="col">Publicación</th><th scope="col">Q</th><th scope="col">Citas</th></tr></thead>
+        <thead><tr><th scope="col">Publicación</th><th scope="col">Cuartil</th><th scope="col">Citas</th></tr></thead>
         <tbody class="publication-list">
         <!-- scholar-publications:start -->
           <tr class="publication" data-year="2017" data-citations="115" data-scholar-id="89e5aoQAAAAJ:9yKSN-GCB0IC" itemscope itemtype="https://schema.org/ScholarlyArticle"><td class="pub-main"><a class="pub-title" itemprop="url" href="publications/2017-feature-extraction-of-galvanic-skin-responses-by-nonnegative-sparse-deco-e0cadfcf/"><span itemprop="headline">Feature extraction of galvanic skin responses by nonnegative sparse deconvolution</span></a><p class="pub-authors"><strong class="profile-author"><span itemprop="author">F. Hernando-Galego</span></strong> · <span itemprop="author">David Luengo</span> · <span itemprop="author">Antonio Artes-Rodriguez</span></p><p class="pub-meta"><time itemprop="datePublished" datetime="2017">2017</time> · <span class="pub-publisher" itemprop="publisher">IEEE</span> · <cite class="pub-journal" itemprop="isPartOf">IEEE Journal of Biomedical and Health Informatics</cite></p></td><td class="pub-quality"><span class="journal-flags"><span class="quartile-badge" title="Mejor cuartil CiteScore 2025 entre las categorías de Scopus">Q1</span><span class="journal-report-marker report-clear" role="img" aria-label="No identificada en el informe bibliométrico aportado; no equivale a una aprobación de ANECA" title="No identificada en el informe bibliométrico aportado; no equivale a una aprobación de ANECA">○</span></span></td><td class="pub-citations"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=89e5aoQAAAAJ&amp;citation_for_view=89e5aoQAAAAJ%3A9yKSN-GCB0IC" aria-label="citas en Google Scholar"><span class="citation-live" data-scholar-citations>115</span></a></td></tr>
@@ -129,6 +135,6 @@
     </section>
   </main>
   <footer>© <span id="year">2026</span> Francisco Hernando-Gallego</footer>
-  <script src="../js/scripts.js"></script>
+  <script src="../js/scripts.js?v=20261215b"></script>
 </body>
 </html>
