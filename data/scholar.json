@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T12:00:06",
+  "updated_at": "2026-12-15T12:00:06",
   "source": "Google Scholar",
   "profile": "https://scholar.google.com/citations?user=89e5aoQAAAAJ",
   "name": "Francisco Hernando-Gallego",
@@ -13,8 +13,8 @@
     "2022": 12,
     "2023": 18,
     "2024": 17,
-    "2025": 64,
-    "2026": 155
+    "2025": 62,
+    "2026": 159
   },
   "publications": [
     {
@@ -61,7 +61,7 @@
       "authors": "Ahmad Salehiyan and Nuria Serrano and F. Hernando-Galego and Diego Martín and José Vicente Álvarez-Bravo",
       "year": "2026",
       "venue": "Computers, Materials & Continua 87 (2), 68, 2026",
-      "citations": 3,
+      "citations": 4,
       "author_pub_id": "89e5aoQAAAAJ:ZeXyd9-uunAC",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3AZeXyd9-uunAC",
       "slug": "2026-a-novel-evolutionary-optimized-transformer-deep-reinforcement-learning-f-4ad8296b",
@@ -158,6 +158,26 @@
       "open_access_url": "https://doi.org/10.3390/math14203679"
     },
     {
+      "title": "HDAWN-HRDAE: A hybrid framework for the music genre classification with the dual temporal and frequency feature modeling",
+      "authors": "Xiaoxu Jie and Mohammad Khishe and F. Hernando-Galego and Diego Martín and Rifaqat Ali and Qusai Y. Shambour and Taher M. Ghazal",
+      "year": "2026",
+      "venue": "Ain Shams Engineering Journal 17 (5), 104115, 2026",
+      "citations": 1,
+      "author_pub_id": "89e5aoQAAAAJ:7PzlFSSx8tAC",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3A7PzlFSSx8tAC",
+      "slug": "2026-hdawn-hrdae-a-hybrid-framework-for-the-music-genre-classification-with-t-ed3142c3",
+      "doi": "10.1016/j.asej.2026.104115",
+      "journal": "Ain Shams Engineering Journal",
+      "publisher": "Elsevier BV",
+      "published": "2026-05",
+      "volume": "17",
+      "issue": "5",
+      "pages": "104115",
+      "type": "journal-article",
+      "openalex_id": "https://openalex.org/W7140443818",
+      "open_access_url": "https://doi.org/10.1016/j.asej.2026.104115"
+    },
+    {
       "title": "Diagnostic Driven Topology Adaptive Generative Adversarial Networks for Improved Breast Cancer Diagnosis",
       "authors": "Weijia Wang and F. Hernando-Galego and Diego Martín and Mohammad Khishe",
       "year": "2026",
@@ -204,7 +224,9 @@
       "slug": "2026-retroalimentacion-formativa-con-ia-generativa-en-programacion-diseno-del-2b29a892",
       "journal": "Actas de las Jenui",
       "publisher": "Asociación de Enseñantes Universitarios de la Informática (AENUI)",
-      "type": "proceedings-article"
+      "type": "proceedings-article",
+      "openalex_id": "https://openalex.org/W7220027281",
+      "open_access_url": "https://hdl.handle.net/10045/170882"
     },
     {
       "title": "Reliability of Short Molecular Dynamics Runs as Screening Labels: Noise Ceilings, Time Dependence and Adaptive Replicate Allocation",
@@ -221,26 +243,6 @@
       "type": "posted-content",
       "openalex_id": "https://openalex.org/W7223178878",
       "open_access_url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15010895/v2"
-    },
-    {
-      "title": "HDAWN-HRDAE: A hybrid framework for the music genre classification with the dual temporal and frequency feature modeling",
-      "authors": "Xiaoxu Jie and Mohammad Khishe and F. Hernando-Galego and Diego Martín and Rifaqat Ali and Qusai Y. Shambour and Taher M. Ghazal",
-      "year": "2026",
-      "venue": "Ain Shams Engineering Journal 17 (5), 104115, 2026",
-      "citations": 0,
-      "author_pub_id": "89e5aoQAAAAJ:7PzlFSSx8tAC",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3A7PzlFSSx8tAC",
-      "slug": "2026-hdawn-hrdae-a-hybrid-framework-for-the-music-genre-classification-with-t-ed3142c3",
-      "doi": "10.1016/j.asej.2026.104115",
-      "journal": "Ain Shams Engineering Journal",
-      "publisher": "Elsevier BV",
-      "published": "2026-05",
-      "volume": "17",
-      "issue": "5",
-      "pages": "104115",
-      "type": "journal-article",
-      "openalex_id": "https://openalex.org/W7140443818",
-      "open_access_url": "https://doi.org/10.1016/j.asej.2026.104115"
     },
     {
       "title": "From Postgraduate to Undergraduate: Quantum Computing in University Education in Computer Engineering within the Spanish Public System",
@@ -648,6 +650,7 @@
       "slug": "2018-stress-level-assessment-with-non-intrusive-sensors-4a144755",
       "publisher": "Universidad Carlos III de Madrid",
       "type": "dissertation",
+      "openalex_id": "https://openalex.org/W2902153983",
       "open_access_url": "https://e-archivo.uc3m.es/entities/publication/0e2f1356-93d3-4157-a919-7fa80c9445ee"
     },
     {
@@ -740,11 +743,11 @@
       "slug": "undated-orthogonal-multi-sequences-for-efficiently-jamming-the-umts-signal-ad1ef654"
     }
   ],
-  "total_citations": 335,
+  "total_citations": 337,
   "citations_5y": 281,
   "hindex": 8,
   "hindex5y": 8,
   "i10index": 7,
   "i10index5y": 7,
-  "citations_current_year": 155
+  "citations_current_year": 159
 }
