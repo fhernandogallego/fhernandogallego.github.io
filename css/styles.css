@@ -172,8 +172,8 @@ body:has(.intro) { border-top: 5px solid var(--link); }
 .intro { padding: 62px 0 34px; isolation: isolate; }
 .intro { padding-right: 28%; }
 .portrait {
-  position: absolute; right: 0; top: 54%; transform: translateY(-50%);
-  width: 26%; aspect-ratio: 1;
+  position: absolute; right: 0; top: 56px; bottom: 10px; pointer-events: none;
+  width: 26%;
   background: url("../assets/img/francisco-hernando.jpg?v=ink") center / contain no-repeat;
 }
 .intro h1 { font-size: clamp(2.1rem, 5vw, 3.2rem); letter-spacing: -.04em; text-wrap: balance; }
@@ -202,7 +202,7 @@ body:has(.intro) { border-top: 5px solid var(--link); }
 a:focus-visible, select:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
 @media (max-width: 740px) {
   .intro { padding-right: 0; }
-  .portrait { position: relative; top: auto; transform: none; width: 150px; margin: -34px 0 12px; }
+  .portrait { position: relative; inset: auto; width: 150px; aspect-ratio: 1; margin: -34px 0 12px; }
   .language { z-index: 1; }
 }
 @media (max-width: 740px) {
