@@ -818,7 +818,7 @@ def render_publication_page(paper: dict, language: str, summaries: dict) -> str:
   <link rel="alternate" hreflang="es" href="https://www.fransdata.com/es/publications/{slug}/">
   <link rel="alternate" hreflang="x-default" href="https://www.fransdata.com/publications/{slug}/">
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-short-hair.png">
-  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/styles.css?v=mono1">
   {citation_meta}
   <script type="application/ld+json">{schema_json}</script>
 </head>
