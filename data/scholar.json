@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:00:06",
+  "updated_at": "2026-12-21T12:00:05",
   "source": "Google Scholar",
   "profile": "https://scholar.google.com/citations?user=89e5aoQAAAAJ",
   "name": "Francisco Hernando-Gallego",
@@ -11,10 +11,10 @@
     "2020": 16,
     "2021": 23,
     "2022": 12,
-    "2023": 18,
+    "2023": 19,
     "2024": 17,
     "2025": 62,
-    "2026": 159
+    "2026": 160
   },
   "publications": [
     {
@@ -224,9 +224,7 @@
       "slug": "2026-retroalimentacion-formativa-con-ia-generativa-en-programacion-diseno-del-2b29a892",
       "journal": "Actas de las Jenui",
       "publisher": "Asociación de Enseñantes Universitarios de la Informática (AENUI)",
-      "type": "proceedings-article",
-      "openalex_id": "https://openalex.org/W7220027281",
-      "open_access_url": "https://hdl.handle.net/10045/170882"
+      "type": "proceedings-article"
     },
     {
       "title": "Reliability of Short Molecular Dynamics Runs as Screening Labels: Noise Ceilings, Time Dependence and Adaptive Replicate Allocation",
@@ -379,6 +377,25 @@
       "open_access_url": "https://www.mdpi.com/1996-1073/18/10/2435/pdf?version=1746794439"
     },
     {
+      "title": "UAV-relay assisted RSMA fluid antenna system: Outage probability analysis",
+      "authors": "Farshad Rostami Ghadi and Masoud Kaveh and F. Hernando-Galego and Diego Martín and Kai-Kit Wong and Chan-Byoung Chae",
+      "year": "2025",
+      "venue": "IEEE Wireless Communications Letters 14 (9), 2907-2911, 2025",
+      "citations": 22,
+      "author_pub_id": "89e5aoQAAAAJ:Y0pCki6q_DkC",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3AY0pCki6q_DkC",
+      "slug": "2025-uav-relay-assisted-rsma-fluid-antenna-system-outage-probability-analysis-5b1a92f4",
+      "doi": "10.1109/lwc.2025.3582753",
+      "journal": "IEEE Wireless Communications Letters",
+      "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+      "published": "2025-09",
+      "volume": "14",
+      "issue": "9",
+      "pages": "2907-2911",
+      "type": "journal-article",
+      "openalex_id": "https://openalex.org/W4411599949"
+    },
+    {
       "title": "Enhancing unmanned marine vehicle path planning: A fractal-enhanced chaotic grey wolf and differential evolution approach",
       "authors": "Chaoyang Zhu and Yassine Bouteraa and Mohammad Khishe and Diego Martín and F. Hernando-Galego and Thavavel Vaiyapuri",
       "year": "2025",
@@ -395,25 +412,6 @@
       "pages": "113481",
       "type": "journal-article",
       "openalex_id": "https://openalex.org/W4409165616"
-    },
-    {
-      "title": "UAV-relay assisted RSMA fluid antenna system: Outage probability analysis",
-      "authors": "Farshad Rostami Ghadi and Masoud Kaveh and F. Hernando-Galego and Diego Martín and Kai-Kit Wong and Chan-Byoung Chae",
-      "year": "2025",
-      "venue": "IEEE Wireless Communications Letters 14 (9), 2907-2911, 2025",
-      "citations": 21,
-      "author_pub_id": "89e5aoQAAAAJ:Y0pCki6q_DkC",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3AY0pCki6q_DkC",
-      "slug": "2025-uav-relay-assisted-rsma-fluid-antenna-system-outage-probability-analysis-5b1a92f4",
-      "doi": "10.1109/lwc.2025.3582753",
-      "journal": "IEEE Wireless Communications Letters",
-      "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
-      "published": "2025-09",
-      "volume": "14",
-      "issue": "9",
-      "pages": "2907-2911",
-      "type": "journal-article",
-      "openalex_id": "https://openalex.org/W4411599949"
     },
     {
       "title": "A hybrid bio-inspired approach for clustering and routing in UWSNs using MPA and HGS",
@@ -671,7 +669,7 @@
       "authors": "F. Hernando-Galego and David Luengo and Antonio Artes-Rodriguez",
       "year": "2017",
       "venue": "IEEE journal of biomedical and health informatics 22 (5), 1385-1394, 2017",
-      "citations": 115,
+      "citations": 116,
       "author_pub_id": "89e5aoQAAAAJ:9yKSN-GCB0IC",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3A9yKSN-GCB0IC",
       "slug": "2017-feature-extraction-of-galvanic-skin-responses-by-nonnegative-sparse-deco-e0cadfcf",
@@ -743,11 +741,11 @@
       "slug": "undated-orthogonal-multi-sequences-for-efficiently-jamming-the-umts-signal-ad1ef654"
     }
   ],
-  "total_citations": 337,
+  "total_citations": 339,
   "citations_5y": 281,
   "hindex": 8,
   "hindex5y": 8,
   "i10index": 7,
   "i10index5y": 7,
-  "citations_current_year": 159
+  "citations_current_year": 160
 }
