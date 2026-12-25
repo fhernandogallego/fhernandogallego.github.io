@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T12:00:06",
+  "updated_at": "2026-12-25T12:00:06",
   "source": "Google Scholar",
   "profile": "https://scholar.google.com/citations?user=89e5aoQAAAAJ",
   "name": "Francisco Hernando-Gallego",
@@ -198,6 +198,26 @@
       "repository_url": "https://uvadoc.uva.es/handle/10324/83809"
     },
     {
+      "title": "A Novel Hybrid Evolutionary Transformer-Long Short-Term Memory Model for Unified Anomaly Detection in IoT and Cyber-Physical Networks",
+      "authors": "Pardis Sadatian Moghaddam and Mahyar Mahmoudi and Nuria Serrano and F. Hernando-Galego and Diego Martín and José Vicente Álvarez-Bravo",
+      "year": "2026",
+      "venue": "Computers, Materials and Continua 88 (3), 2026",
+      "citations": 1,
+      "author_pub_id": "89e5aoQAAAAJ:hFOr9nPyWt4C",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3AhFOr9nPyWt4C",
+      "slug": "2026-a-novel-hybrid-evolutionary-transformer-long-short-term-memory-model-for-b83f9f82",
+      "doi": "10.32604/cmc.2026.081311",
+      "journal": "Computers, Materials & Continua",
+      "publisher": "Tech Science Press",
+      "published": "2026",
+      "volume": "88",
+      "issue": "3",
+      "pages": "1-10",
+      "type": "journal-article",
+      "openalex_id": "https://openalex.org/W7166526688",
+      "open_access_url": "https://www.techscience.com/cmc/online/detail/27335/pdf"
+    },
+    {
       "title": "When Can a Molecular-Dynamics Simulation Stop?",
       "authors": "F. Hernando-Galego and Diego García-Santos and Dimitar Vasilev-Vasilev and Alberto Gómez-Gómez and Alfonso Campo-Camacho",
       "year": "2026",
@@ -297,26 +317,6 @@
       "type": "journal-article",
       "openalex_id": "https://openalex.org/W7132816933",
       "open_access_url": "https://doi.org/10.1016/j.eij.2026.100908"
-    },
-    {
-      "title": "A Novel Hybrid Evolutionary Transformer-Long Short-Term Memory Model for Unified Anomaly Detection in IoT and Cyber-Physical Networks",
-      "authors": "Pardis Sadatian Moghaddam and Mahyar Mahmoudi and Nuria Serrano and F. Hernando-Galego and Diego Martín and José Vicente Álvarez-Bravo",
-      "year": "2026",
-      "venue": "Computers, Materials and Continua 88 (3), 2026",
-      "citations": 0,
-      "author_pub_id": "89e5aoQAAAAJ:hFOr9nPyWt4C",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3AhFOr9nPyWt4C",
-      "slug": "2026-a-novel-hybrid-evolutionary-transformer-long-short-term-memory-model-for-b83f9f82",
-      "doi": "10.32604/cmc.2026.081311",
-      "journal": "Computers, Materials & Continua",
-      "publisher": "Tech Science Press",
-      "published": "2026",
-      "volume": "88",
-      "issue": "3",
-      "pages": "1-10",
-      "type": "journal-article",
-      "openalex_id": "https://openalex.org/W7166526688",
-      "open_access_url": "https://www.techscience.com/cmc/online/detail/27335/pdf"
     },
     {
       "title": "A Hybrid Transformer-Generative Adversarial Network-Gated Recurrent Unit Model for Intelligent Load Balancing and Demand Forecasting in Smart Power Grids",
@@ -743,7 +743,7 @@
       "slug": "undated-orthogonal-multi-sequences-for-efficiently-jamming-the-umts-signal-ad1ef654"
     }
   ],
-  "total_citations": 339,
+  "total_citations": 340,
   "citations_5y": 281,
   "hindex": 8,
   "hindex5y": 8,
