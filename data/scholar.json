@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:00:06",
+  "updated_at": "2026-12-26T12:00:07",
   "source": "Google Scholar",
   "profile": "https://scholar.google.com/citations?user=89e5aoQAAAAJ",
   "name": "Francisco Hernando-Gallego",
@@ -9,12 +9,12 @@
     "2018": 9,
     "2019": 12,
     "2020": 16,
-    "2021": 23,
+    "2021": 24,
     "2022": 12,
     "2023": 19,
     "2024": 17,
     "2025": 62,
-    "2026": 160
+    "2026": 161
   },
   "publications": [
     {
@@ -420,7 +420,7 @@
       "authors": "Haitao Li and Mohammad Khishe and F. Hernando-Galego and Diego Martín",
       "year": "2025",
       "venue": "Sustainable Computing: Informatics and Systems 46, 101108, 2025",
-      "citations": 8,
+      "citations": 9,
       "author_pub_id": "89e5aoQAAAAJ:zYLM7Y9cAGgC",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3AzYLM7Y9cAGgC",
       "slug": "2025-a-hybrid-bio-inspired-approach-for-clustering-and-routing-in-uwsns-using-759f5342",
@@ -671,7 +671,7 @@
       "authors": "F. Hernando-Galego and David Luengo and Antonio Artes-Rodriguez",
       "year": "2017",
       "venue": "IEEE journal of biomedical and health informatics 22 (5), 1385-1394, 2017",
-      "citations": 116,
+      "citations": 117,
       "author_pub_id": "89e5aoQAAAAJ:9yKSN-GCB0IC",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3A9yKSN-GCB0IC",
       "slug": "2017-feature-extraction-of-galvanic-skin-responses-by-nonnegative-sparse-deco-e0cadfcf",
@@ -709,7 +709,7 @@
       "authors": "F. Hernando-Galego and Antonio Artés-Rodríguez",
       "year": "2015",
       "venue": "arXiv preprint arXiv:1507.03482, 2015",
-      "citations": 22,
+      "citations": 23,
       "author_pub_id": "89e5aoQAAAAJ:qjMakFHDy7sC",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3AqjMakFHDy7sC",
       "slug": "2015-individual-performance-calibration-using-physiological-stress-signals-b59faf83",
@@ -743,11 +743,11 @@
       "slug": "undated-orthogonal-multi-sequences-for-efficiently-jamming-the-umts-signal-ad1ef654"
     }
   ],
-  "total_citations": 340,
+  "total_citations": 343,
   "citations_5y": 281,
-  "hindex": 8,
+  "hindex": 9,
   "hindex5y": 8,
   "i10index": 7,
   "i10index5y": 7,
-  "citations_current_year": 160
+  "citations_current_year": 161
 }
