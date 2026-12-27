@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:00:07",
+  "updated_at": "2026-12-27T12:00:05",
   "source": "Google Scholar",
   "profile": "https://scholar.google.com/citations?user=89e5aoQAAAAJ",
   "name": "Francisco Hernando-Gallego",
@@ -13,8 +13,8 @@
     "2022": 12,
     "2023": 19,
     "2024": 17,
-    "2025": 62,
-    "2026": 161
+    "2025": 63,
+    "2026": 164
   },
   "publications": [
     {
@@ -77,6 +77,26 @@
       "open_access_url": "https://cdn.techscience.press/files/cmc/2026/TSP_CMC-87-2/TSP_CMC_75336/TSP_CMC_75336.pdf"
     },
     {
+      "title": "Multi-Criteria Decision-Making (MIVES) and Geographic Information Systems for Evaluating the Sustainability of Tourism Activities Around Costa Rica’s Protected Natural Areas",
+      "authors": "Juan Diego Araya and F. Hernando-Galego and Javier Velázquez",
+      "year": "2026",
+      "venue": "Earth 7 (1), 28, 2026",
+      "citations": 3,
+      "author_pub_id": "89e5aoQAAAAJ:4DMP91E08xMC",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3A4DMP91E08xMC",
+      "slug": "2026-multi-criteria-decision-making-mives-and-geographic-information-systems-86478b99",
+      "doi": "10.3390/earth7010028",
+      "journal": "Earth",
+      "publisher": "MDPI AG",
+      "published": "2026-02-11",
+      "volume": "7",
+      "issue": "1",
+      "pages": "28",
+      "type": "journal-article",
+      "openalex_id": "https://openalex.org/W7128599947",
+      "open_access_url": "https://www.mdpi.com/2673-4834/7/1/28/pdf?version=1770820588"
+    },
+    {
       "title": "Use of Machine Learning models as surrogate models for finding regions of structural properties of MOFs with high hydrogen storage capacities at room temperature and moderate …",
       "authors": "A. Granja-DelRío and F. Hernando-Galego and I. Cabria",
       "year": "2026",
@@ -94,26 +114,6 @@
       "type": "journal-article",
       "openalex_id": "https://openalex.org/W7154939663",
       "open_access_url": "https://uvadoc.uva.es/handle/10324/84313"
-    },
-    {
-      "title": "Multi-Criteria Decision-Making (MIVES) and Geographic Information Systems for Evaluating the Sustainability of Tourism Activities Around Costa Rica’s Protected Natural Areas",
-      "authors": "Juan Diego Araya and F. Hernando-Galego and Javier Velázquez",
-      "year": "2026",
-      "venue": "Earth 7 (1), 28, 2026",
-      "citations": 2,
-      "author_pub_id": "89e5aoQAAAAJ:4DMP91E08xMC",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3A4DMP91E08xMC",
-      "slug": "2026-multi-criteria-decision-making-mives-and-geographic-information-systems-86478b99",
-      "doi": "10.3390/earth7010028",
-      "journal": "Earth",
-      "publisher": "MDPI AG",
-      "published": "2026-02-11",
-      "volume": "7",
-      "issue": "1",
-      "pages": "28",
-      "type": "journal-article",
-      "openalex_id": "https://openalex.org/W7128599947",
-      "open_access_url": "https://www.mdpi.com/2673-4834/7/1/28/pdf?version=1770820588"
     },
     {
       "title": "Graph-based temporal anomaly detection with self-supervised contrastive learning and dynamic adaptive thresholding for acoustic howling suppression",
@@ -379,6 +379,24 @@
       "open_access_url": "https://www.mdpi.com/1996-1073/18/10/2435/pdf?version=1746794439"
     },
     {
+      "title": "Enhancing unmanned marine vehicle path planning: A fractal-enhanced chaotic grey wolf and differential evolution approach",
+      "authors": "Chaoyang Zhu and Yassine Bouteraa and Mohammad Khishe and Diego Martín and F. Hernando-Galego and Thavavel Vaiyapuri",
+      "year": "2025",
+      "venue": "Knowledge-Based Systems 317, 113481, 2025",
+      "citations": 23,
+      "author_pub_id": "89e5aoQAAAAJ:YsMSGLbcyi4C",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3AYsMSGLbcyi4C",
+      "slug": "2025-enhancing-unmanned-marine-vehicle-path-planning-a-fractal-enhanced-chaot-8f409bb5",
+      "doi": "10.1016/j.knosys.2025.113481",
+      "journal": "Knowledge-Based Systems",
+      "publisher": "Elsevier BV",
+      "published": "2025-05",
+      "volume": "317",
+      "pages": "113481",
+      "type": "journal-article",
+      "openalex_id": "https://openalex.org/W4409165616"
+    },
+    {
       "title": "UAV-relay assisted RSMA fluid antenna system: Outage probability analysis",
       "authors": "Farshad Rostami Ghadi and Masoud Kaveh and F. Hernando-Galego and Diego Martín and Kai-Kit Wong and Chan-Byoung Chae",
       "year": "2025",
@@ -396,24 +414,6 @@
       "pages": "2907-2911",
       "type": "journal-article",
       "openalex_id": "https://openalex.org/W4411599949"
-    },
-    {
-      "title": "Enhancing unmanned marine vehicle path planning: A fractal-enhanced chaotic grey wolf and differential evolution approach",
-      "authors": "Chaoyang Zhu and Yassine Bouteraa and Mohammad Khishe and Diego Martín and F. Hernando-Galego and Thavavel Vaiyapuri",
-      "year": "2025",
-      "venue": "Knowledge-Based Systems 317, 113481, 2025",
-      "citations": 22,
-      "author_pub_id": "89e5aoQAAAAJ:YsMSGLbcyi4C",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3AYsMSGLbcyi4C",
-      "slug": "2025-enhancing-unmanned-marine-vehicle-path-planning-a-fractal-enhanced-chaot-8f409bb5",
-      "doi": "10.1016/j.knosys.2025.113481",
-      "journal": "Knowledge-Based Systems",
-      "publisher": "Elsevier BV",
-      "published": "2025-05",
-      "volume": "317",
-      "pages": "113481",
-      "type": "journal-article",
-      "openalex_id": "https://openalex.org/W4409165616"
     },
     {
       "title": "A hybrid bio-inspired approach for clustering and routing in UWSNs using MPA and HGS",
@@ -528,6 +528,20 @@
       "open_access_url": "https://www.preprints.org/frontend/manuscript/12c2b0598e14dc025aaecbfca128dfbe/download_pub"
     },
     {
+      "title": "A constant-time hardware architecture for the CSIDH key-exchange protocol",
+      "authors": "Sina Bagheri and Masoud Kaveh and F. Hernando-Galego and Diego Martín and Nuria Serrano",
+      "year": "2025",
+      "venue": "arXiv preprint arXiv:2508.11082, 2025",
+      "citations": 2,
+      "author_pub_id": "89e5aoQAAAAJ:5nxA0vEk-isC",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3A5nxA0vEk-isC",
+      "slug": "2025-a-constant-time-hardware-architecture-for-the-csidh-key-exchange-protoco-bed1b284",
+      "doi": "10.48550/arXiv.2508.11082",
+      "published": "2025-08-14",
+      "type": "posted-content",
+      "open_access_url": "https://arxiv.org/pdf/2508.11082"
+    },
+    {
       "title": "Unified Anomaly Detection in IoT and Cyber-Physical Networks Using Evo-Transformer-LSTM: Validation on Four CIC Benchmarks",
       "authors": "Pardis Sadatian Moghaddam and Mahyar Mahmoudi and Nuria Serrano and F. Hernando-Galego and Diego Martín",
       "year": "2025",
@@ -542,20 +556,6 @@
       "type": "posted-content",
       "openalex_id": "https://openalex.org/W4417179371",
       "open_access_url": "https://www.preprints.org/frontend/manuscript/b86cfc50b800c295ce1be09cc37e7e9f/download_pub"
-    },
-    {
-      "title": "A constant-time hardware architecture for the CSIDH key-exchange protocol",
-      "authors": "Sina Bagheri and Masoud Kaveh and F. Hernando-Galego and Diego Martín and Nuria Serrano",
-      "year": "2025",
-      "venue": "arXiv preprint arXiv:2508.11082, 2025",
-      "citations": 1,
-      "author_pub_id": "89e5aoQAAAAJ:5nxA0vEk-isC",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3A5nxA0vEk-isC",
-      "slug": "2025-a-constant-time-hardware-architecture-for-the-csidh-key-exchange-protoco-bed1b284",
-      "doi": "10.48550/arXiv.2508.11082",
-      "published": "2025-08-14",
-      "type": "posted-content",
-      "open_access_url": "https://arxiv.org/pdf/2508.11082"
     },
     {
       "title": "Uso de asistentes de IA en Programación Orientada a Objetos: impacto de una guía de buenas prácticas en la autopercepción y estrategias de los estudiantes",
@@ -709,7 +709,7 @@
       "authors": "F. Hernando-Galego and Antonio Artés-Rodríguez",
       "year": "2015",
       "venue": "arXiv preprint arXiv:1507.03482, 2015",
-      "citations": 23,
+      "citations": 24,
       "author_pub_id": "89e5aoQAAAAJ:qjMakFHDy7sC",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=89e5aoQAAAAJ&citation_for_view=89e5aoQAAAAJ%3AqjMakFHDy7sC",
       "slug": "2015-individual-performance-calibration-using-physiological-stress-signals-b59faf83",
@@ -743,11 +743,11 @@
       "slug": "undated-orthogonal-multi-sequences-for-efficiently-jamming-the-umts-signal-ad1ef654"
     }
   ],
-  "total_citations": 343,
+  "total_citations": 347,
   "citations_5y": 281,
   "hindex": 9,
   "hindex5y": 8,
   "i10index": 7,
   "i10index5y": 7,
-  "citations_current_year": 161
+  "citations_current_year": 164
 }
