@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:00:05",
+  "updated_at": "2026-12-28T12:00:05",
   "source": "Google Scholar",
   "profile": "https://scholar.google.com/citations?user=89e5aoQAAAAJ",
   "name": "Francisco Hernando-Gallego",
@@ -14,7 +14,7 @@
     "2023": 19,
     "2024": 17,
     "2025": 63,
-    "2026": 164
+    "2026": 163
   },
   "publications": [
     {
@@ -749,5 +749,5 @@
   "hindex5y": 8,
   "i10index": 7,
   "i10index5y": 7,
-  "citations_current_year": 164
+  "citations_current_year": 163
 }
